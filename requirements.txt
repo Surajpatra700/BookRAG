@@ -1,0 +1,13 @@
+pypdf
+qdrant-client
+requests
+tqdm
+python-dotenv
+sentence-transformers
+transformers
+accelerate
+torch
+sentencepiece
+fastapi
+uvicorn
+streamlit
